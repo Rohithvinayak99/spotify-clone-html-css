@@ -13,6 +13,7 @@ Album information section
 Volume control slider
 Font Awesome icons integration
 Clean and organized HTML & CSS structure
+
 🛠️ Technologies Used
 HTML5
 CSS3
